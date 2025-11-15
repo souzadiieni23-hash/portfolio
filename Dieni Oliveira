@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Desenvolvedora Front-End</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #4a4aee;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 40px auto;
+    }
+    .section-title {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      border-left: 5px solid #4a4aee;
+      padding-left: 10px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #eee;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dienifer Oliveira – Front-End Developer</h1>
+    <p>HTML5 • CSS3 • Simple and Modern Web Pages</p>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>I am a beginner front-end developer creating professional web pages using HTML5 and CSS3. I am looking for freelance opportunities to build simple pages, landing pages, portfolios and layout adjustments.</p>
+
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Personal About Me Page</h3>
+        <p>Simple page created with HTML and CSS to present professional information.</p>
+      </div>
+
+      <div class="card">
+        <h3>Simple Landing Page</h3>
+        <p>Landing page model focused on visual organization and conversion.</p>
+      </div>
+
+      <div class="card">
+        <h3>Portfolio Page</h3>
+        <p>Professional structure to demonstrate skills and projects.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Contact</h2>
+    <p>Email: souzadiieni23@gmail.com</p>
+    <p>WhatsApp: +55 51 99637-8491</p>
+
+    <h2 class="section-title">Real Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1: Professional “About Me” Page</h3>
+        <p>Page created for professional presentation using HTML5 and CSS3. Clean, organized and responsive design.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 2: Product Landing Page</h3>
+        <p>Simple landing page with benefit sections, CTA and modern layout.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 3: Complete Portfolio Page</h3>
+        <p>Portfolio built with HTML and CSS showcasing skills and contact details.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 - Portfolio developed by Dienifer Oliveira
+  </footer>
+</body>
+</html>
